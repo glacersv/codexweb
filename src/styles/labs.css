@@ -688,14 +688,17 @@
 .eval-preview { min-height: 420px; }
 .eval-pdf-full { margin-top: 20px; }
 .eval-pdf-pages {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-  gap: 18px;
-  align-items: start;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 22px;
+  max-width: 1000px;
+  margin: 0 auto;
 }
 .eval-pdf-pages img {
   display: block;
   width: 100%;
+  max-width: 1000px;
   height: auto;
   border: 1px solid var(--border-subtle);
   border-radius: var(--radius-sm);
