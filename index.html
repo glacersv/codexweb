@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./src/styles/main.css?v=2026-11-26a" />
+  <link rel="stylesheet" href="./src/styles/main.css?v=2026-12-01a" />
 </head>
 <body>
 
@@ -98,6 +98,11 @@
             <span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M8 8l-4 4 4 4M16 8l4 4-4 4M14 4l-4 16"/></svg></span>
             <span class="nav-text">HTML + CSS juntos</span>
             <span class="nav-num">09</span>
+          </button>
+          <button type="button" class="nav-item" data-module="evaluacion">
+            <span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></span>
+            <span class="nav-text">Evaluación final</span>
+            <span class="nav-num">10</span>
           </button>
         </nav>
 
@@ -875,6 +880,127 @@ header {
             </div>
           </section>
 
+          <!-- ========== EVALUACIÓN: PROYECTO WEB DESDE CERO ========== -->
+          <section id="mod-evaluacion" class="module-panel" aria-labelledby="title-evaluacion">
+            <div class="section-hero">
+              <div>
+                <div class="eyebrow">Evaluación · Proyecto web desde cero</div>
+                <h1 class="headline" id="title-evaluacion">Reproduce el sitio “Soluciones Digitales”</h1>
+                <p class="subheadline">
+                  Crea tu proyecto con tres archivos separados: <code>index.html</code>, <code>css/estilos.css</code> y <code>js/script.js</code>. Pega tu código aquí, compara con la referencia y comprueba tu resultado.
+                </p>
+                <div class="hero-meta">
+                  <span class="meta-chip"><b>HTML + CSS + JS</b> en archivos separados</span>
+                  <span class="meta-chip"><b>100 puntos</b> de rúbrica</span>
+                  <span class="meta-chip">Guía y referencia <b>bloqueadas</b></span>
+                </div>
+              </div>
+              <div class="row">
+                <button type="button" class="btn btn-sm btn-primary" id="btn-eval-check">Comprobar proyecto</button>
+                <button type="button" class="btn btn-sm err-text" id="btn-eval-clear">Limpiar</button>
+              </div>
+            </div>
+
+            <div class="blocks-layout eval-layout">
+              <div class="stack-16">
+                <div class="panel">
+                  <div class="panel-header">
+                    <span class="panel-title">1. Consigna</span>
+                    <span class="mono-tag">ENTREGA</span>
+                  </div>
+                  <div class="pad eval-locked">
+                    <p class="hint" style="margin-bottom:10px;">Crea esta estructura en tu escritorio:</p>
+                    <pre class="eval-tree">proyecto-web-2026/
+├── index.html
+├── css/
+│   └── estilos.css
+└── js/
+    └── script.js</pre>
+                    <ol class="eval-steps">
+                      <li><b>index.html:</b> DOCTYPE, idioma español, enlace al CSS y script al final.</li>
+                      <li><b>Header:</b> logo, menú de 5 enlaces y botón de menú móvil.</li>
+                      <li><b>Hero:</b> título con resaltado, subtítulo, CTA e ilustración.</li>
+                      <li><b>Tres pilares</b> de valor y <b>tres métricas</b> con contadores.</li>
+                      <li><b>Servicios:</b> tres tarjetas que abren el modal.</li>
+                      <li><b>Modal:</b> formulario, confirmación y cierre.</li>
+                      <li><b>JavaScript:</b> menú, enlace activo, modal y contadores al hacer scroll.</li>
+                      <li><b>Prueba:</b> guarda los tres archivos y abre <code>index.html</code> en el navegador.</li>
+                    </ol>
+                    <p class="hint" style="margin-top:10px;">La guía y la referencia no se pueden seleccionar ni copiar. Tus espacios de código sí son editables.</p>
+                  </div>
+                </div>
+
+                <div class="panel">
+                  <div class="panel-header">
+                    <span class="panel-title">Rúbrica</span>
+                    <span class="mono-tag tabular">100 PTS</span>
+                  </div>
+                  <div class="pad eval-locked">
+                    <div class="eval-rubric">
+                      <span class="eval-chip">HTML · 45</span>
+                      <span class="eval-chip">CSS · 30</span>
+                      <span class="eval-chip">JS · 25</span>
+                    </div>
+                    <p class="hint" style="margin-top:10px;">Cada comprobación vale 5 puntos. El verificador marca en verde lo que cumples y en rojo lo que falta.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="stack-16">
+                <div class="panel">
+                  <div class="panel-header">
+                    <span class="panel-title">2. Pega tu código</span>
+                    <div class="row">
+                      <button type="button" class="btn btn-sm" id="btn-eval-preview">Ver mi proyecto</button>
+                    </div>
+                  </div>
+                  <div class="pad">
+                    <label class="field-label" for="eval-html">index.html</label>
+                    <textarea id="eval-html" class="code-area" style="min-height:150px;width:100%;" spellcheck="false" placeholder="&lt;!DOCTYPE html&gt;&#10;&lt;html lang=&quot;es&quot;&gt;..."></textarea>
+
+                    <label class="field-label" for="eval-css" style="margin-top:12px;">css/estilos.css</label>
+                    <textarea id="eval-css" class="code-area" style="min-height:150px;width:100%;" spellcheck="false" placeholder=":root { --primary: #064acb; } ..."></textarea>
+
+                    <label class="field-label" for="eval-js" style="margin-top:12px;">js/script.js</label>
+                    <textarea id="eval-js" class="code-area" style="min-height:150px;width:100%;" spellcheck="false" placeholder="const menuToggle = document.getElementById('menuToggle'); ..."></textarea>
+                  </div>
+                </div>
+              </div>
+
+              <div class="stack-16">
+                <div class="panel">
+                  <div class="panel-header">
+                    <span class="panel-title">3. Resultado</span>
+                    <span class="mono-tag tabular" id="eval-score">0/100</span>
+                  </div>
+                  <div class="pad">
+                    <div class="eval-scorebar"><span id="eval-scorebar-fill"></span></div>
+                    <p class="hint" id="eval-feedback" style="margin-bottom:10px;">Pega tu código y haz clic en Comprobar proyecto.</p>
+                    <div id="eval-results" class="eval-results">
+                      <p class="hint">Todavía no hay resultados.</p>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="panel">
+                  <div class="panel-header">
+                    <span class="panel-title">Tu vista previa</span>
+                    <span class="mono-tag">RESULTADO</span>
+                  </div>
+                  <iframe id="eval-preview" class="blocks-preview eval-preview" sandbox="allow-scripts" title="Vista previa del proyecto del alumno"></iframe>
+                </div>
+
+                <div class="panel">
+                  <div class="panel-header">
+                    <span class="panel-title">Diseño de referencia</span>
+                    <span class="mono-tag">OBJETIVO · SIN COPIA</span>
+                  </div>
+                  <iframe id="eval-reference" class="blocks-preview eval-preview" src="./evaluacion/referencia.html" sandbox="allow-scripts" title="Diseño de referencia de la evaluación"></iframe>
+                </div>
+              </div>
+            </div>
+          </section>
+
           <!-- ========== GALERÍA DE LA CLASE ========== -->
           <section id="mod-galeria" class="module-panel" aria-labelledby="title-galeria">
             <div class="gallery-intro">
@@ -936,6 +1062,6 @@ header {
     </div>
   </div>
 
-  <script type="module" src="./dist/js/main.js?v=2026-11-26a"></script>
+  <script type="module" src="./dist/js/main.js?v=2026-12-01a"></script>
 </body>
 </html>
