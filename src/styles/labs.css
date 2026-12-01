@@ -686,6 +686,26 @@
   color: var(--text-muted);
 }
 .eval-preview { min-height: 420px; }
+.eval-pdf-pages {
+  max-height: 560px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding-right: 4px;
+}
+.eval-pdf-pages img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+  background: #fff;
+  pointer-events: none;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-user-drag: none;
+}
 
 @media (max-width: 1200px) {
   .blocks-layout { grid-template-columns: 1fr; }
